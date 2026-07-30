@@ -1,0 +1,26 @@
+package com.example.rag_system.shared;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ControllerAdvice;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+
+
+@ControllerAdvice
+public class GlobalExceptionHandler {
+    @ExceptionHandler(Exception.class)
+    public ResponseEntity<APIResponse> handleException(Exception e){
+        return ResponseEntity.internalServerError().body(APIResponse.builder()
+        .data(null)
+        .message(e.getMessage())
+        .statusCode(StatusCode.UNKNOWN_ERROR)
+        .build());
+    }
+    @ExceptionHandler(BaseBusinessException.class)
+    public ResponseEntity<APIResponse> handleInvalidFileException(BaseBusinessException e){
+        return ResponseEntity.internalServerError().body(APIResponse.builder()
+        .data(null)
+        .message(e.getMessage())
+        .statusCode(StatusCode.UNKNOWN_ERROR)
+        .build());
+    }
+}
