@@ -11,7 +11,7 @@ public class GlobalExceptionHandler {
     public ResponseEntity<APIResponse> handleException(Exception e){
         return ResponseEntity.internalServerError().body(APIResponse.builder()
         .data(null)
-        .message(e.getMessage())
+        .message(IMessages.UNKNOWN_ERROR)
         .statusCode(StatusCode.UNKNOWN_ERROR)
         .build());
     }
@@ -19,8 +19,8 @@ public class GlobalExceptionHandler {
     public ResponseEntity<APIResponse> handleInvalidFileException(BaseBusinessException e){
         return ResponseEntity.internalServerError().body(APIResponse.builder()
         .data(null)
-        .message(e.getMessage())
-        .statusCode(StatusCode.UNKNOWN_ERROR)
+        .message(IMessages.BUSINESS_ERROR)
+        .statusCode(StatusCode.BUSINESS_ERROR)
         .build());
     }
 }
