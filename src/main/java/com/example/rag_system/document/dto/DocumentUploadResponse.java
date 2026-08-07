@@ -1,17 +1,18 @@
 package com.example.rag_system.document.dto;
 
+import com.example.rag_system.document.DocumentStatus;
+
+import lombok.Builder;
+
 /**
  * DocumentUploadResponse
  */
-public class DocumentUploadResponse {
+@Builder
+public record DocumentUploadResponse (
 
-    private String message;
-    private String documentId;
-    private UploadStatus status;
+    String message,
+    String documentId,
+    DocumentStatus status
+) {
 
-    static enum UploadStatus {
-            IN_QUEUE,
-            UPLOADING,
-            UPLOADED
-    }
 }

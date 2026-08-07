@@ -1,10 +1,5 @@
 package com.example.rag_system.chat.internal;
 
-public enum Intent {
-	UNKNOWN,
-	QUERY,
-	COMMAND,
-	OTHER
-}
+import com.example.rag_system.chat.Intent;
 
 public record IntentClassification(Intent intent, String reasoning) {}
