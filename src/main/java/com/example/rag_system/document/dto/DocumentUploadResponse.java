@@ -1,5 +1,7 @@
 package com.example.rag_system.document.dto;
 
+import com.example.rag_system.document.DocumentStatus;
+
 import lombok.Builder;
 
 /**
@@ -10,12 +12,7 @@ public record DocumentUploadResponse (
 
     String message,
     String documentId,
-    UploadStatus status
+    DocumentStatus status
 ) {
 
-    static enum UploadStatus {
-            IN_QUEUE,
-            UPLOADING,
-            UPLOADED
-    }
 }
