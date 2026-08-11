@@ -19,7 +19,7 @@ public class GlobalExceptionHandler {
     public ResponseEntity<APIResponse> handleInvalidFileException(BaseBusinessException e){
         return ResponseEntity.internalServerError().body(APIResponse.builder()
         .data(null)
-        .message(IMessages.BUSINESS_ERROR)
+        .message(e.getMessage())
         .statusCode(StatusCode.BUSINESS_ERROR)
         .build());
     }
