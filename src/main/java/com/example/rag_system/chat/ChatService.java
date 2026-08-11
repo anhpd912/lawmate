@@ -3,7 +3,7 @@ package com.example.rag_system.chat;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
 
-import com.example.rag_system.shared.IConstants;
+import com.example.rag_system.chat.internal.LegalPromptTemplate;
 
 import reactor.core.publisher.Flux;
 
@@ -17,7 +17,7 @@ public class ChatService {
 
     public Flux<String> chat(ChatRequestDto chatRequestDto) {
         return chatClient.prompt()
-                .system(IConstants.SYSTEM_PROMPT)
+                .system(LegalPromptTemplate.SYSTEM_PROMPT)
                 .user(chatRequestDto.message())
                 .stream()
                 .content();
