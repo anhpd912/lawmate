@@ -19,7 +19,7 @@ public class DocumentController {
     private final DocumentService documentService;
 
     @PostMapping(value = "/upload")
-    public ResponseEntity<APIResponse> uploadDocument(@RequestParam("file") MultipartFile file) {
+    public ResponseEntity<APIResponse<Object>> uploadDocument(@RequestParam("file") MultipartFile file) {
         String fileName = file.getOriginalFilename().toLowerCase();
         if (!(fileName.endsWith(".pdf") ||
                 fileName.endsWith(".docx") ||
