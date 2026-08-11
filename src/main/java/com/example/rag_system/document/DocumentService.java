@@ -10,7 +10,6 @@ import lombok.RequiredArgsConstructor;
 @Service
 @RequiredArgsConstructor
 public class DocumentService {
-    private final DocumentUploadProducer documentUploadProducer;
 
     public DocumentUploadResponse uploadDocument(MultipartFile file){
         return null;
