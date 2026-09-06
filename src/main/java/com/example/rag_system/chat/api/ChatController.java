@@ -1,7 +1,9 @@
-package com.example.rag_system.chat;
+package com.example.rag_system.chat.api;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+
+import com.example.rag_system.chat.internal.service.ChatService;
 
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;

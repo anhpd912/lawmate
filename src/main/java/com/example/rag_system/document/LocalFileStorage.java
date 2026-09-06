@@ -5,10 +5,13 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.UUID;
 
-import org.apache.commons.codec.digest.DigestUtils;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import org.springframework.web.multipart.MultipartFile;
+
+import com.example.rag_system.document.internal.domain.FileStorage;
+import com.example.rag_system.document.internal.exception.DuplicateDocumentException;
+import com.example.rag_system.document.internal.exception.InvalidFileTypeException;
 
 @Component
 public class LocalFileStorage implements FileStorage {

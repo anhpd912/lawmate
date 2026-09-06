@@ -1,10 +1,12 @@
-package com.example.rag_system.document;
+package com.example.rag_system.document.api;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
+import com.example.rag_system.document.internal.exception.InvalidFileTypeException;
+import com.example.rag_system.document.internal.service.DocumentService;
 import com.example.rag_system.shared.APIResponse;
 
 import lombok.RequiredArgsConstructor;

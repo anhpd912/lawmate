@@ -1,8 +1,9 @@
-package com.example.rag_system.chat;
+package com.example.rag_system.chat.internal.service;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
 
+import com.example.rag_system.chat.api.ChatRequestDto;
 import com.example.rag_system.chat.internal.LegalPromptTemplate;
 
 import reactor.core.publisher.Flux;

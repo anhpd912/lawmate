@@ -1,6 +1,6 @@
-package com.example.rag_system.document.dto;
+package com.example.rag_system.document.api.dto;
 
-import com.example.rag_system.document.DocumentStatus;
+import com.example.rag_system.document.internal.domain.DocumentStatus;
 
 import lombok.Builder;
 

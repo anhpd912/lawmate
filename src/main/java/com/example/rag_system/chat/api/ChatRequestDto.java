@@ -1,4 +1,4 @@
-package com.example.rag_system.chat;
+package com.example.rag_system.chat.api;
 
 
 public record ChatRequestDto(

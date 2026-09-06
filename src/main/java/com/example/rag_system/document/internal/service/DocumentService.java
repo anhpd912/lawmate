@@ -1,12 +1,15 @@
-package com.example.rag_system.document;
+package com.example.rag_system.document.internal.service;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 
-import com.example.rag_system.document.dto.DocumentUploadResponse;
-import com.example.rag_system.document.internal.Document;
-import com.example.rag_system.document.internal.DocumentRepository;
+import com.example.rag_system.document.api.dto.DocumentUploadResponse;
+import com.example.rag_system.document.internal.domain.Document;
+import com.example.rag_system.document.internal.domain.DocumentStatus;
+import com.example.rag_system.document.internal.domain.FileStorage;
+import com.example.rag_system.document.internal.exception.DuplicateDocumentException;
+import com.example.rag_system.document.internal.repository.DocumentRepository;
 
 import lombok.RequiredArgsConstructor;
 

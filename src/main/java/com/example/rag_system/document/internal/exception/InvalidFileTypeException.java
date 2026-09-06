@@ -1,4 +1,4 @@
-package com.example.rag_system.document;
+package com.example.rag_system.document.internal.exception;
 
 import org.springframework.http.HttpStatus;
 
